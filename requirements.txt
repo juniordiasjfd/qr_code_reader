@@ -1,0 +1,6 @@
+opencv-python>=4.5
+pillow>=9.0
+numpy>=1.21
+
+# Opcional: melhora a leitura em casos dificeis (precisa da DLL do zbar).
+# pyzbar>=0.1.9
